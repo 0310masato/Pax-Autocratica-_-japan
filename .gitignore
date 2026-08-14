@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.xlsx
+*.exe
+*.unity3d
+*.bundle
+source-audit/
+private/
+game/
+PACKET-VALIDATION.json
+RETURN-VALIDATION.json

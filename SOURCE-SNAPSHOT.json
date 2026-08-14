@@ -1,0 +1,30 @@
+{
+  "contract_version": "PA-LOC-2PC-v2",
+  "steam_app_id": "1067360",
+  "steam_build_id": "24690937",
+  "language_policy": {
+    "meaning_source": "english_slot_0_only",
+    "simplified_chinese_use": "forbidden_for_translation",
+    "existing_japanese_seed": "reference_only_unreviewed"
+  },
+  "original_data": {
+    "bytes": 506356251,
+    "sha256": "c1a121365d176935129f2b81996128de0f1afd4f5cde387b161ba43118ad6ea2"
+  },
+  "original_font_bundle": {
+    "bytes": 53023641,
+    "sha256": "4c4e8bbd9502749600b4bc504503cab7dd15cf87bf46ca137e12ddbc8fba190c"
+  },
+  "audit_csv": {
+    "bytes": 31767963,
+    "sha256": "0039ed6fc4285443e03b958ceb42ddb2756ad34718e306310b80e666ac0c6c49"
+  },
+  "seed_csv_sha256": "2fa1823cee0eb1ca3c9e82e0884f0341c1fecf721f51060bcf6418191897f559",
+  "term_count": 46712,
+  "english_source_eligible_key_count": 45855,
+  "blocked_no_meaningful_english_key_count": 852,
+  "blocked_non_english_source_key_count": 5,
+  "translation_unit_count": 27891,
+  "source_snapshot_sha256": "a7adcecc1e25ce4a49f9cde8386d8fd7644c9432f5af806c6370d64d1093f768",
+  "created_at": "2026-08-14T11:05:19+09:00"
+}

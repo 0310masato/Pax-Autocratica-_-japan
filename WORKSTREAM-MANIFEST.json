@@ -1,0 +1,68 @@
+{
+  "contract_version": "PA-LOC-2PC-v2",
+  "created_at": "2026-08-14T11:05:19+09:00",
+  "source_snapshot_sha256": "a7adcecc1e25ce4a49f9cde8386d8fd7644c9432f5af806c6370d64d1093f768",
+  "policy": {
+    "translation_source": "english_only",
+    "duplicate_english_split_across_owners": false,
+    "game_apply_authorized": false,
+    "public_japanese_seed_column_omitted": true,
+    "public_master_corpus_omitted": true
+  },
+  "mutable_workpack_columns": [
+    "japanese_translation",
+    "translation_status",
+    "translator_notes"
+  ],
+  "counts": {
+    "source_keys": 46712,
+    "english_source_eligible_keys": 45855,
+    "blocked_no_meaningful_english_keys": 852,
+    "blocked_non_english_source_keys": 5,
+    "translation_units": 27891,
+    "priorities": {
+      "P0": 4650,
+      "P2": 23241
+    },
+    "seed_statuses": {
+      "reference_only_unreviewed": 4564,
+      "none": 23320,
+      "conflict_requires_review": 7
+    },
+    "initial_assignment_units": {
+      "main-pc": 250,
+      "other-pc": 250
+    },
+    "initial_assignment_english_chars": {
+      "main-pc": 3491,
+      "other-pc": 3891
+    },
+    "qa_issues": 864
+  },
+  "files": {
+    "SOURCE-SNAPSHOT.json": {
+      "bytes": 1116,
+      "sha256": "9c4627efcdca8cd4d775767287efa76564427905b39bc10dc177f9510f6002af"
+    },
+    "GLOSSARY-EN-JA.csv": {
+      "bytes": 692,
+      "sha256": "881987732156619b597141be85c5a87aa5ac0dd9d39b904bf2530c466e80f3f6"
+    },
+    "work/WORKPACK-RTX5080.csv": {
+      "bytes": 98612,
+      "sha256": "92a37f927e874a5bd46ad0c37eba9a4ebb9c2ce5774e66861a8df883c5f74c25"
+    },
+    "work/WORKPACK-OTHER-PC.csv": {
+      "bytes": 98453,
+      "sha256": "8d3e1676deeb94b67a57261d60d79ab8184816b2275b0a89ded6461e5d087976"
+    },
+    "work/ASSIGNMENTS-RTX5080.csv": {
+      "bytes": 48832,
+      "sha256": "55f10930d007b337c587a3543503e25800ab1a81dd062c6a9fbf2ee7cc25ac81"
+    },
+    "work/ASSIGNMENTS-OTHER-PC.csv": {
+      "bytes": 49082,
+      "sha256": "27e092bf5da0fc56bfc0bd524d51e38b71295ff8574dd87233ab7d81cd2a4d81"
+    }
+  }
+}

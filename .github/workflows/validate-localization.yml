@@ -1,0 +1,58 @@
+name: Validate localization workstreams
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile validators
+        run: python -m py_compile tools/validate_packet.py tools/validate_return.py
+      - name: Validator self-tests
+        run: |
+          python tools/validate_packet.py --self-test
+          python tools/validate_return.py --self-test
+      - name: Validate RTX5080 packet
+        run: >-
+          python tools/validate_packet.py
+          --snapshot SOURCE-SNAPSHOT.json
+          --manifest WORKSTREAM-MANIFEST.json
+          --assignments work/ASSIGNMENTS-RTX5080.csv
+          --workpack work/WORKPACK-RTX5080.csv
+          --assignment-id rtx5080-20260814-a001
+          --owner main-pc
+      - name: Validate Other PC packet
+        run: >-
+          python tools/validate_packet.py
+          --snapshot SOURCE-SNAPSHOT.json
+          --manifest WORKSTREAM-MANIFEST.json
+          --assignments work/ASSIGNMENTS-OTHER-PC.csv
+          --workpack work/WORKPACK-OTHER-PC.csv
+          --assignment-id otherpc-20260814-a001
+          --owner other-pc
+      - name: Validate returns when present
+        shell: bash
+        run: |
+          if [[ -f returns/translations-rtx5080-20260814-a001.csv ]]; then
+            python tools/validate_return.py \
+              --baseline work/WORKPACK-RTX5080.csv \
+              --return returns/translations-rtx5080-20260814-a001.csv \
+              --assignment-id rtx5080-20260814-a001 \
+              --owner main-pc
+          fi
+          if [[ -f returns/translations-otherpc-20260814-a001.csv ]]; then
+            python tools/validate_return.py \
+              --baseline work/WORKPACK-OTHER-PC.csv \
+              --return returns/translations-otherpc-20260814-a001.csv \
+              --assignment-id otherpc-20260814-a001 \
+              --owner other-pc
+          fi

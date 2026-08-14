@@ -1,0 +1,15 @@
+﻿english_term,japanese_term,status,usage_note
+Settings,設定,provisional,UI heading or button
+Language,言語,provisional,UI language selector
+Sensitivity,感度,provisional,input setting
+Aim Sensitivity,照準感度,provisional,input setting
+Confirm,確認,provisional,confirmation action
+Cancel,キャンセル,provisional,cancel action
+Back,戻る,provisional,navigation action
+Exit,終了,provisional,exit action
+Quit,終了,provisional,quit action
+Save,保存,provisional,save action
+Load,読み込む,provisional,load action
+Continue,続ける,provisional,continue action
+New Game,ニューゲーム,provisional,main menu action
+Update Log,更新履歴,provisional,main menu heading
